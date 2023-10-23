@@ -1,1 +1,0 @@
-Ganteng Banget Gua
